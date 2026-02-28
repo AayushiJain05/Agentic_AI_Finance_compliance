@@ -1,0 +1,5 @@
+streamlit
+langchain
+pydantic
+requests
+google-cloud-logging
